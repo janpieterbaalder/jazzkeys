@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#F4EEE1"/>
+  <rect x="40" y="40" width="432" height="432" rx="84" fill="none" stroke="#1D1B18" stroke-width="6" opacity=".18"/>
+  <g transform="translate(96 150)">
+    <rect x="0" y="0" width="320" height="212" rx="14" fill="#FBF8F1" stroke="#1D1B18" stroke-width="8"/>
+    <line x1="64" y1="0" x2="64" y2="212" stroke="#1D1B18" stroke-width="6"/>
+    <line x1="128" y1="0" x2="128" y2="212" stroke="#1D1B18" stroke-width="6"/>
+    <line x1="192" y1="0" x2="192" y2="212" stroke="#1D1B18" stroke-width="6"/>
+    <line x1="256" y1="0" x2="256" y2="212" stroke="#1D1B18" stroke-width="6"/>
+    <rect x="44" y="0" width="40" height="128" rx="6" fill="#1D1B18"/>
+    <rect x="108" y="0" width="40" height="128" rx="6" fill="#9E2B25"/>
+    <rect x="236" y="0" width="40" height="128" rx="6" fill="#1D1B18"/>
+  </g>
+  <text x="256" y="118" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="64" fill="#1D1B18">Jazz</text>
+</svg>

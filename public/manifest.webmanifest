@@ -1,0 +1,15 @@
+{
+  "name": "JazzKeys — jazzpiano leren",
+  "short_name": "JazzKeys",
+  "description": "Leer stap voor stap jazzpiano spelen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4EEE1",
+  "theme_color": "#F4EEE1",
+  "lang": "nl",
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
